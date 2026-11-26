@@ -2,3 +2,4 @@
 gradio>=5.0
 numpy
 soundfile
+maya3[server] @ git+https://github.com/MayaResearch/maya2-native
